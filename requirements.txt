@@ -1,0 +1,29 @@
+# Web framework
+fastapi
+uvicorn[standard]
+
+# Config / env
+python-dotenv
+pydantic-settings
+
+# LLM
+openai
+instructor
+
+# Search tool
+tavily-python
+
+# HTTP client (used by tools, browser worker later)
+httpx
+
+# Agent orchestration framework
+langgraph
+
+# Local embeddings (Phase 4 Batch O — citation verifier)
+sentence-transformers
+
+# Clean HTML content extraction (Phase 4 Batch P — browser worker)
+trafilatura
+
+# LLM observability (Phase 5 Batch U — Langfuse)
+langfuse

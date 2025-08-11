@@ -1,0 +1,33 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Editors / tooling
+.vscode/
+.idea/
+.claude/
+
+# AI assistant instruction files
+CLAUDE.md
+AGENTS.md
+**/CLAUDE.md
+**/AGENTS.md
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Eval run outputs (keep dir, ignore generated runs)
+tests/eval/results/*
+!tests/eval/results/.gitkeep
