@@ -1,0 +1,138 @@
+{
+  "version": "1.0",
+  "description": "10-question eval set for comparing single-agent baseline vs multi-agent swarm. Questions chosen for stable answers (not time-sensitive current events) so the eval is reproducible.",
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "simple",
+      "question": "Who created the Python programming language and when?",
+      "expected_topics": [
+        "name of the creator",
+        "year/decade the language started",
+        "context of creation (where, why)"
+      ],
+      "expected_facts": [
+        "Guido van Rossum",
+        "late 1980s OR 1989 OR 1991"
+      ]
+    },
+    {
+      "id": 2,
+      "difficulty": "simple",
+      "question": "In what year was the first iPhone released and by which company?",
+      "expected_topics": [
+        "release year",
+        "company that released it",
+        "person who announced it (optional)"
+      ],
+      "expected_facts": [
+        "2007",
+        "Apple"
+      ]
+    },
+    {
+      "id": 3,
+      "difficulty": "simple",
+      "question": "What is the capital city of Australia?",
+      "expected_topics": [
+        "the correct city name",
+        "clarification that it is not Sydney or Melbourne"
+      ],
+      "expected_facts": [
+        "Canberra"
+      ]
+    },
+    {
+      "id": 4,
+      "difficulty": "simple",
+      "question": "Who founded SpaceX and in what year?",
+      "expected_topics": [
+        "founder",
+        "founding year",
+        "purpose of founding (optional)"
+      ],
+      "expected_facts": [
+        "Elon Musk",
+        "2002"
+      ]
+    },
+    {
+      "id": 5,
+      "difficulty": "moderate",
+      "question": "What is the difference between supervised and unsupervised learning in machine learning?",
+      "expected_topics": [
+        "definition of supervised learning",
+        "definition of unsupervised learning",
+        "labeled vs unlabeled data distinction",
+        "example tasks for each"
+      ],
+      "expected_facts": []
+    },
+    {
+      "id": 6,
+      "difficulty": "moderate",
+      "question": "How does HTTPS work to secure web traffic?",
+      "expected_topics": [
+        "TLS/SSL protocol",
+        "public/private key encryption",
+        "certificate authorities",
+        "handshake process"
+      ],
+      "expected_facts": []
+    },
+    {
+      "id": 7,
+      "difficulty": "moderate",
+      "question": "What is the difference between Docker containers and virtual machines?",
+      "expected_topics": [
+        "what a virtual machine is",
+        "what a container is",
+        "kernel sharing vs full OS",
+        "performance/overhead differences",
+        "isolation differences"
+      ],
+      "expected_facts": []
+    },
+    {
+      "id": 8,
+      "difficulty": "moderate",
+      "question": "What is the difference between SQL and NoSQL databases?",
+      "expected_topics": [
+        "structured vs unstructured data",
+        "schema (rigid vs flexible)",
+        "scalability differences",
+        "ACID vs BASE",
+        "example databases for each"
+      ],
+      "expected_facts": []
+    },
+    {
+      "id": 9,
+      "difficulty": "complex",
+      "question": "Compare LangChain and LangGraph in terms of architecture, use cases, and state management.",
+      "expected_topics": [
+        "LangChain architecture (linear chains)",
+        "LangGraph architecture (graph-based, state machine)",
+        "use cases where LangChain fits best",
+        "use cases where LangGraph fits best",
+        "state management differences",
+        "relationship between the two libraries"
+      ],
+      "expected_facts": []
+    },
+    {
+      "id": 10,
+      "difficulty": "complex",
+      "question": "What are the main differences between Rust and Go for systems programming, considering memory safety, concurrency model, and performance?",
+      "expected_topics": [
+        "Rust memory safety (ownership, borrow checker)",
+        "Go memory safety (garbage collection)",
+        "Rust concurrency (async/await, send/sync)",
+        "Go concurrency (goroutines, channels)",
+        "performance characteristics of each",
+        "learning curve / developer experience differences"
+      ],
+      "expected_facts": []
+    }
+  ]
+}
